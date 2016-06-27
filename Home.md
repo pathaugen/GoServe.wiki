@@ -1,4 +1,4 @@
-Welcome to the GoServe wiki!
+# Welcome to the GoServe wiki!
 
 * QuickStart
 * Administration
