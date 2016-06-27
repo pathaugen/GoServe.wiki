@@ -4,6 +4,6 @@
 * [Administration](https://github.com/pathaugen/GoServe/wiki/Administration)
   * Monitoring
   * Starting and Stopping the Webserver(s)
-* Advanced Configuration
+* [Advanced Configuration](https://github.com/pathaugen/GoServe/wiki/Advanced-Configuration)
   * Multiple Webservers
   * Multiple Domains
