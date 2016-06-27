@@ -1,5 +1,7 @@
 # Welcome to the GoServe wiki!
 
+***
+
 * **[QuickStart](https://github.com/pathaugen/GoServe/wiki/Quickstart)**
 * **[Administration](https://github.com/pathaugen/GoServe/wiki/Administration)**
   * Monitoring
