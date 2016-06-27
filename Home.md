@@ -1,7 +1,7 @@
 # Welcome to the GoServe wiki!
 
 * QuickStart
-* Administration
+* [Administration](https://github.com/pathaugen/GoServe/wiki/Administration)
   * Monitoring
   * Starting and Stopping the Webserver(s)
 * Advanced Configuration
