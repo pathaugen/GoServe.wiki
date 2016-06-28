@@ -9,4 +9,4 @@
 * **[Advanced Configuration](https://github.com/pathaugen/GoServe/wiki/Advanced-Configuration)**
   * Multiple Webservers
   * Multiple Domains
-* **[Those Using GoServe!](https://github.com/pathaugen/GoServe/wiki/Those-Using-GoServe!)
+* **[Those Using GoServe!](https://github.com/pathaugen/GoServe/wiki/Those-Using-GoServe!)**
