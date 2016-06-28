@@ -1,4 +1,4 @@
-# Companies and Organizations Using GoServe!
+# Those Using GoServe!
 
 If you are using GoServe! in your company or organization, add to the list and any details you wish to provide!
 
